@@ -645,4 +645,5 @@
   "lts-24.70" = import ./lts-24.70.nix;
   "lts-24.71" = import ./lts-24.71.nix;
   "lts-24.72" = import ./lts-24.72.nix;
+  "lts-24.73" = import ./lts-24.73.nix;
 }
