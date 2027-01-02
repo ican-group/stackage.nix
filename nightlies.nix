@@ -3321,4 +3321,5 @@
   "nightly-2026-12-30" = import ./nightly-2026-12-30.nix;
   "nightly-2026-12-31" = import ./nightly-2026-12-31.nix;
   "nightly-2027-01-01" = import ./nightly-2027-01-01.nix;
+  "nightly-2027-01-02" = import ./nightly-2027-01-02.nix;
 }
